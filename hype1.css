@@ -1,0 +1,247 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Typewriter animation */
+
+.typewriter {
+    visibility: hidden;
+}
+
+.typewriter.typing::after {
+    content: "|";
+    animation: blink 0.8s infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}
+
+body {
+    background-color: #080707;
+    overflow: hidden;
+    font-family: Georgia, serif;
+}
+
+/* GAME CONTAINER */
+.game-container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background: #080707;
+}
+.hypebeast {
+  height: 50%
+  
+}
+
+.hypebeast img {
+    position:relative;
+    width: 50%;
+    height: auto;
+    bottom: 21.5%;
+
+}
+
+/* BACKGROUND */
+.background {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.background img {
+    position: center;
+    width: 85%;
+    height: 85%;
+    object-fit: cover;
+}
+
+
+
+
+
+/* CHARACTER DIALOGUE */
+.character-name {
+   position: fixed;
+  top: auto;        
+  bottom: 80px;     
+  left: 0;
+  right: 0;
+  margin: 0 auto;   
+  
+  width: 90%;
+  max-width: 99vw;
+    color: white;
+  font-family: "yoon-px-pixelbatang", sans-serif;
+font-weight: 400;
+font-style: normal;
+
+    font-size: 45px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+.hypebeast-text{
+    color: #d30015;
+     
+}
+/* DIALOGUE BOX */
+.dialogue-box {
+
+  position: fixed;      
+  bottom: 9%;          
+  left: 50%;
+  transform: translateX(-50%); 
+  width: fit-content;    
+  min-width: 35%;      
+  min-height: 8%;
+  padding: 10px 10px;
+    
+
+    background: rgba(12, 8, 10, 0.92);
+    color: #eee;
+
+    box-shadow: 0 0 20px rgba(100, 0, 0, 0.3);
+
+
+/* DIALOGUE TEXT */
+
+    font-family: "yoon-px-pixelbatang", sans-serif;
+font-weight: 400;
+font-style: normal;
+    font-size: 1.8rem;
+    line-height: 1.7;
+    max-width: 90%;
+}
+
+/* NEXT BUTTON */
+.next-button {
+    position: fixed;
+    width: 5%;
+    height: auto;
+    top: 70%;
+    right: 2%;
+    border: none;
+    background: transparent;
+
+}
+
+/* CHOICES */
+.choice-container {
+    position: absolute;
+    z-index: 7;
+    top: 35%;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    width: 300px;
+}
+
+.choice-button {
+    padding: 15px;
+    background: rgba(10, 5, 8, 0.9);
+    color: white;
+
+    border: 1px solid #754044;
+    font-family: Georgia, serif;
+    font-size: 16px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.choice-button:hover {
+    background: #55171d;
+    border-color: #d47a7a;
+}
+
+/* OVERLAY IMAGES */
+.overlay-image {
+    position: absolute;
+    z-index: 8;
+    width: 100px;
+    height: auto;
+    pointer-events: none;
+}
+
+.overlay-one {
+    bottom: 5%;
+    right: 3%;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+    .character {
+        height: 65%;
+    }
+
+    .character-left {
+        left: -10%;
+    }
+
+    .character-right {
+        right: -10%;
+    }
+
+    .dialogue-container {
+        width: 94%;
+        left: 3%;
+    }
+
+    .dialogue-box {
+        min-height: 130px;
+        padding: 25px;
+    }
+
+    .dialogue-text {
+        font-size: 16px;
+    }
+
+    .choice-container {
+        width: 80%;
+    }
+}
+
+
+
+/* HIDE DIALOGUE INITIALLY */
+.dialogue-container {
+    display: none;
+
+    position: absolute;
+    z-index: 10;
+    bottom: 4%;
+    left: 5%;
+    width: 90%;
+}
+
+/* SHOW DIALOGUE */
+.dialogue-container.active {
+    display: block;
+}
+
+/* CLICKABLE CHARACTERS */
+.character {
+    cursor: pointer;
+    transition: transform 0.3s, filter 0.3s;
+}
+
+/* HOVER EFFECT */
+.character:hover {
+    transform: scale(1.03);
+    filter: brightness(1.2);
+}

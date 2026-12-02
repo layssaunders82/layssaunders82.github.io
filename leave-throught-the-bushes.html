@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Horror Game</title>
+    <link href="style.css" rel="stylesheet"/>
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+<main class="game-container">
+
+    <!-- SUCCESSFUL ENDING SCENE -->
+    <div class="scene-step ending-scene success-ending" hidden>
+
+        <div class="background">
+            <img alt="Scene background" src="Images/bush.png"/>
+        </div>
+
+        <div class="ending-overlay"></div>
+
+        <section aria-label="Dialogue" class="dialogue-box ending-dialogue" hidden>
+            <p class="typewriter">You leave through the bushes quietly escaping from this chaos
+Escaping from the chaos, as screams filled with pure terror rang in your ears, your gut spoke louder than logic, but nothing about this situation was logical, at least your life is safe at your hands...for now.</p>
+        </section>
+
+        <section aria-label="Ending" class="choice-panel ending-panel" hidden>
+
+            <p class="choice-prompt">YOU SURVIVED</p>
+
+            <div class="choice-options">
+                <a class="choice-button" href="start.html">Restart</a>
+            </div>
+
+        </section>
+
+    </div>
+
+</main>
+
+</body>
+</html>

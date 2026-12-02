@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Horror Game</title>
+<link href="style.css" rel="stylesheet"/>
+<script defer="" src="script.js"></script>
+</head>
+<body>
+<div id="intro" hidden>
+    <video id="intro-video"
+           autoplay
+           muted
+           playsinline
+           src="media/WARN.mp4">
+    </video>
+
+    <button id="sound" type="button">Enable Sound</button>
+    <button id="skip" type="button">Skip</button>
+</div>
+
+<main class="game-container">
+
+    <div class="scene-step" data-play-intro hidden>
+    </div>
+
+    <div class="scene-step" hidden>
+        <div class="background">
+            <img alt="Scene background"
+                 src="Images/phoim.png"/>
+
+            <img class="phone-hand"
+                 alt="Hand holding phone"
+                 src="Images/phoim hand.png"/>
+        </div>
+
+        <section aria-label="Dialogue" class="dialogue-box" hidden>
+            <p class="typewriter">You gotta be fucking kidding me.</p>
+        </section>
+
+        <a aria-label="Next scene"
+           class="next-button"
+           data-advance
+           hidden
+           href="#">
+            <img alt="Next" src="Images/arrow.png"/>
+        </a>
+    </div>
+
+<div class="scene-step" hidden="">
+<div class="background">
+<img alt="Scene background" src="Images/HOR1.png"/>
+</div>
+<section aria-label="Dialogue" class="dialogue-box" hidden="">
+<p class="typewriter">You turn around to see people eyeying you down. You sit down on the seat you get up from. A man approaches you.</p>
+</section>
+<a aria-label="Next scene" class="next-button" data-advance="" hidden="" href="#">
+<img alt="Next" src="Images/arrow.png"/>
+</a>
+</div><div class="scene-step" hidden="">
+<div class="background">
+<img alt="Scene background" src="Images/HOR1.png"/>
+</div>
+<div class="hypebeast">
+<img alt="Character" src="Images/Hypebeast_.png"/>
+</div>
+<section aria-label="Dialogue" class="dialogue-box" hidden="">
+<p class="typewriter hypebeast-text">Excuse me? Hi, how are you? Where you heading for tonight?</p>
+</section>
+<section aria-label="Choose your response" class="choice-panel" hidden="">
+<p class="choice-prompt">Choose an option</p>
+<div class="choice-options">
+<a class="choice-button" href="hi-i-m-heading-home-why.html">Hi...I'm heading home, why</a>
+<a class="choice-button" href="ignore-him.html">ignore him</a>
+</div>
+</section>
+</div></main>
+</body>
+</html>
